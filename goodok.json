@@ -1,12 +1,12 @@
 {
-  "Version": "18.40.00",
+  "Version": "18.50.00",
   "Title": "V2rayVPN",
   "Subtitle": "",
-  "Features": "v18.40.00",
+  "Features": "v18.50.00",
   "Description": "دانلود مستقیم فیلتر خراب جدید اومده",
   "BtnLater": "باز شود",
   "BtnUpdate": "دانلود",
-  "Url": "",
+  "Url": "https://e.pcloud.link/publink/show?code=XZDvs57ZFtWIChYcWi5bhiadVuBa1LcQnnCcnKKsmytwy4n2BPcb",
   "ForceUpdate": false,
   "Reminder": "7m",      
   "BtnTimer": 0         
